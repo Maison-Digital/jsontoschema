@@ -1,6 +1,6 @@
 {
   "name": "@maisondigital/jsontoschema",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Convert JSON to a simplified, human-readable schema. Types replace values, arrays merge into one representative item, optional fields get marked with ?.",
   "keywords": [
     "json",
